@@ -9,12 +9,12 @@ export type Role = {
 /** Reverse chronological. */
 export const experience: Role[] = [
   {
-    company: 'Microgreen Technologies · Client: bp',
+    company: 'British Petroleum (bp)',
     title: 'AI Software Engineer – iOS',
     period: 'Sep 2026 – Present',
-    location: 'BPme Australia (client region)',
+    location: 'Pune, India',
     highlights: [
-      'Sole iOS engineer supporting BPme Australia, coordinating customer-support issues with the core platform and regional engineering teams.',
+      'Sole iOS engineer on the BPme Australia third-party client project, coordinating customer-support issues with the core platform and regional engineering teams.',
       'Delivered fraud-prevention controls for Pay for Fuel, including Max Fill, payment-method-first ordering, and server-driven limits and validation.',
       'Supported the mass forced-upgrade go-live for updated terms and permissions, plus Australian release backports and branch synchronisation.',
       'Independently built a full-stack traffic recording and API response-mocking platform used by BPme teams in the US, Europe, South Africa, and Australia.',
