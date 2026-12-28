@@ -16,7 +16,7 @@ export function NextProjectCTA() {
           />
           <div className="relative">
             <p className="text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-primary">
-              Available immediately
+              {site.availability}
             </p>
             <h2 className="mt-4 text-3xl font-semibold tracking-tight text-text-primary md:text-5xl">
               {site.nextProject.title}

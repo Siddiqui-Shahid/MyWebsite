@@ -8,7 +8,7 @@ export type SkillCategory = {
 export const shippingIntro =
   'I ship native iOS and Flutter with the same production bar: MVVM / Clean Architecture, crash-free releases, TestFlight / store hygiene, and ownership from feature to App Store.'
 
-/** Top ATS keywords for iOS + Flutter roles */
+/** Top ATS keywords for mobile and AI-native roles */
 export const atsKeywords = [
   'Swift',
   'SwiftUI',
@@ -30,6 +30,8 @@ export const atsKeywords = [
   'Push notifications',
   'Offline-first',
   'Protocol-Oriented Programming',
+  'Server-Driven UI',
+  'On-device AI',
 ] as const
 
 export const skillCategories: SkillCategory[] = [
@@ -43,6 +45,7 @@ export const skillCategories: SkillCategory[] = [
       'async/await',
       'URLSession',
       'XCTest',
+      'XCUITest',
       'TestFlight',
       'StoreKit',
     ],
@@ -70,13 +73,14 @@ export const skillCategories: SkillCategory[] = [
       'Deep links',
       'Push (Airship)',
       'Mixpanel',
+      'Server-Driven UI',
       'CMS-driven UI',
       'SSL pinning',
       'Crashlytics',
     ],
   },
   {
-    title: 'Tools',
+    title: 'AI & tooling',
     items: [
       'Xcode',
       'Android Studio',
@@ -85,6 +89,11 @@ export const skillCategories: SkillCategory[] = [
       'Instruments',
       'Firebase',
       'NestJS',
+      'Apple Foundation Models',
+      'Gemini Nano',
+      'TensorFlow Lite',
+      'Offline RAG (BM25 and embeddings)',
+      'Context Engineering',
       'Cursor',
     ],
   },

@@ -4,12 +4,12 @@ export const site = {
   email: 'teamworkwithshahid@gmail.com',
   linkedin: 'https://www.linkedin.com/in/shahidsiddiquiios/',
   github: 'https://github.com/Siddiqui-Shahid',
+  availability: '30-day notice period (negotiable)',
   hero: {
-    availability: 'Available immediately · iOS & Flutter roles',
-    headline: 'iOS & Flutter engineer',
-    tagline: 'who ships production apps',
+    headline: 'iOS & AI-native software engineer',
+    tagline: 'Swift + Flutter',
     subheadline:
-      '3.5+ years of native iOS (Swift, SwiftUI, UIKit) and Flutter. BookMyShow at 30+ lakh DAU, District by Zomato, and NBA / WNBA apps on the App Store — plus Flutter products shipped end-to-end.',
+      '3.5+ years building and shipping consumer apps. Sole iOS engineer supporting BPme Australia, with work on fraud prevention and regional releases. Previously shipped iOS features at BookMyShow for 30+ lakh daily users and built NBA / WNBA apps.',
     photoAlt: 'Portrait of Shahid, iOS and Flutter engineer',
     stackCards: ['iOS · SwiftUI · UIKit', 'Flutter · Dart', 'MVVM · Clean Architecture'] as const,
     stats: [
@@ -26,11 +26,11 @@ export const site = {
     ] as const,
   },
   about:
-    'I am an iOS and Flutter engineer. At BookMyShow I owned revenue-critical iOS surfaces for 30+ lakh daily users (ads, event bottom sheet, backend-driven UI) while keeping 99.95%+ crash-free sessions. At District by Zomato I shipped native billing and booking flows. At Raw Engineering I delivered NBA / WNBA fan apps still on the App Store. In Flutter I built FinTrack — a privacy-first expense tracker with offline Hive storage and store-ready Crashlytics / Remote Config — and GymFlow, a gym-ops member app on a NestJS API. I use MVVM, Clean Architecture, and production habits (SSL pinning, deep links, TestFlight) so releases stay stable.',
+    'I work as an AI Software Engineer – iOS and am the sole iOS engineer supporting BPme Australia. I deliver fraud-prevention payment flows, coordinate customer-support issues with core and international teams, and support regional releases and forced upgrades. I also built a full-stack traffic recording and API response-mocking platform used across BPme regions. Previously, I owned revenue-critical iOS features at BookMyShow, delivered the Free Parking billing feature at District by Zomato, and built NBA / WNBA fan apps at Raw Engineering. In personal Flutter projects, I built on-device AI features using Apple Foundation Models, Gemini Nano, and TensorFlow Lite.',
   nextProject: {
     title: 'Hiring an iOS or Flutter engineer?',
     subtext:
-      'Available immediately. Production iOS at consumer scale, Flutter products shipped solo, and App Store ownership from feature to release.',
+      'Production iOS at consumer scale, Flutter products, and App Store ownership from feature to release.',
     cta: 'Email me',
   },
   contact: {
